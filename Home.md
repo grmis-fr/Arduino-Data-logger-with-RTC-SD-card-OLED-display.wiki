@@ -10,4 +10,6 @@ This code is for an Arduino pro-mini connected to:
   - an SSD1306 OLED display (I2C interface)
 
 
-The systems monitors the changes of state of an digital pin (#2) of the Arduino, and writes time and date of each change to the SD card (file "data.txt"). It is also possible to set the time and date of the RTC using a special file on the SD card ("setdate.txt"). Finally, the OLED display shows the time of each change of the input pin.
+The systems monitors the changes of state of an digital pin (#2) of the Arduino, and writes time and date of each change to the SD card (file "data.txt"). As a bonus, the temperature (from the internal RTC temperature sensor) is also written to the file. When booting, if the file "data.txt" does not exist, it is created. Othewise the data are appended to it.
+
+It is also possible to set the time and date of the RTC using a special file on the SD card ("setdate.txt"). Finally, the OLED display shows the time of each change of the input pin.
