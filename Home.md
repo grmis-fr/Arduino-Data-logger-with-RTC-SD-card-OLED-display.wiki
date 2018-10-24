@@ -4,7 +4,7 @@ Welcome to the Arduino-Data-logger-with-RTC-SD-card-OLED-display wiki!
 
 # Arduino-Data-logger-with-RTC-SD-card-OLED-display
 
-This code is for an Arduino pro-mini connected to:
+This code is for an Arduino UNO (or equivalent) connected to:
   - A real time clock DS3231 (RTC) module (I2C interface).
   - A SD card reader (with SPI interface).
   - an SSD1306 OLED display (I2C interface)
