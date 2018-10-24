@@ -18,6 +18,4 @@ The code is based on the following libraries
 - Wire.h : Library for I2C  bus communication (with the RTC module)
 - DS3231.h : Real-time clock (RTC) module library
 - SPI : Library for SPI  bus communication (with the SD card reader)
-
-
-- SSD1306Ascii.h and SSD1306AsciiWire.h:  ASCII-only (uses less memory than graphical versions) OLED display library
+- SSD1306Ascii.h and SSD1306AsciiWire.h:  ASCII-only (uses less memory than graphical versions) OLED display library. Link [github.com/greiman/SSD1306Ascii](https://github.com/greiman/SSD1306Ascii)
